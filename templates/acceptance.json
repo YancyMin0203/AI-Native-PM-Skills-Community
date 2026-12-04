@@ -1,0 +1,58 @@
+{
+  "status": "DRAFT",
+  "target_level": "simulation",
+  "version": null,
+  "baseline_id": null,
+  "visual_protocol": "visual-protocol.json",
+  "cases": [
+    {
+      "id": "QA-01",
+      "dimension": "UI",
+      "expected": "视觉门禁及关键区通过",
+      "actual": null,
+      "status": "UNVERIFIED",
+      "evidence": null,
+      "blocking": true
+    },
+    {
+      "id": "QA-02",
+      "dimension": "UX",
+      "expected": "主流程及异常分支符合规格",
+      "actual": null,
+      "status": "UNVERIFIED",
+      "evidence": null,
+      "blocking": true
+    },
+    {
+      "id": "QA-03",
+      "dimension": "业务",
+      "expected": "模拟数据标注、口径与筛选联动正确",
+      "actual": null,
+      "status": "UNVERIFIED",
+      "evidence": null,
+      "blocking": true
+    },
+    {
+      "id": "QA-04",
+      "dimension": "工程",
+      "expected": "可运行且无阻断性错误",
+      "actual": null,
+      "status": "UNVERIFIED",
+      "evidence": null,
+      "blocking": true
+    },
+    {
+      "id": "QA-05",
+      "dimension": "生产",
+      "expected": "真实接口、权限、部署、性能与回滚已验证（生产适用）",
+      "actual": null,
+      "status": "UNVERIFIED",
+      "evidence": null,
+      "blocking": true,
+      "applies_to": [
+        "production"
+      ],
+      "blocking_note": "仅生产目标阻断；其他目标按协议判定适用性，不得标记为已通过"
+    }
+  ]
+}

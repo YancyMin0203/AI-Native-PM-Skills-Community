@@ -1,0 +1,31 @@
+{
+  "status": "EXAMPLE_NOT_APPROVED",
+  "primitive": {
+    "color": {
+      "navy-900": "#0B2033",
+      "gold-300": "#FFD393"
+    },
+    "spacing": {
+      "4": 4,
+      "8": 8,
+      "16": 16
+    }
+  },
+  "semantic": {
+    "surface.default": {
+      "ref": "primitive.color.navy-900"
+    },
+    "text.metric": {
+      "ref": "primitive.color.gold-300"
+    },
+    "gap.card": {
+      "ref": "primitive.spacing.16"
+    }
+  },
+  "font": {
+    "family": "待核对实际字体",
+    "size_unit": "CSS px"
+  },
+  "theme": "示例，不强制使用",
+  "source": null
+}

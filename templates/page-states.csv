@@ -1,0 +1,5 @@
+page_id,page_name,entry,role,action,state,expected,return_path,requirement_id,acceptance_id
+P-01,示例页面,待定义,待定义,查询,normal,待确认,待定义,REQ-01,AC-01
+P-01,示例页面,待定义,待定义,查询,loading,待确认,待定义,REQ-01,待填写
+P-01,示例页面,待定义,待定义,查询,empty,待确认,待定义,REQ-01,待填写
+P-01,示例页面,待定义,待定义,查询,error,待确认,待定义,REQ-01,待填写

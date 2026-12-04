@@ -1,0 +1,25 @@
+{
+  "protocol_id": "DRAFT-01",
+  "approved": false,
+  "mode": "replica",
+  "image_size": [
+    1280,
+    720
+  ],
+  "min_global_ssim": 0.98,
+  "min_region_ssim": 0.98,
+  "strict_pixel_equal": false,
+  "max_non_target_diff_fraction": 0,
+  "key_regions": [
+    {
+      "name": "示例标题区（请替换）",
+      "rect": [
+        0,
+        0,
+        1280,
+        100
+      ]
+    }
+  ],
+  "target_regions": []
+}

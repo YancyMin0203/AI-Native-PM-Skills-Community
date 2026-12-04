@@ -1,0 +1,28 @@
+{
+  "status": "DRAFT",
+  "components": [
+    {
+      "id": "metric-card",
+      "code_path": null,
+      "figma_node": null,
+      "tokens": [
+        "surface.default",
+        "text.metric",
+        "gap.card"
+      ],
+      "props": {
+        "label": "string",
+        "value": "number|string",
+        "unit": "string"
+      },
+      "states": [
+        "normal",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": "待填写",
+      "test_ids": []
+    }
+  ]
+}

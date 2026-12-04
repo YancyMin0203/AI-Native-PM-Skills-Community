@@ -1,0 +1,12 @@
+{
+  "status": "DRAFT",
+  "baseline_id": "待填写",
+  "git_revision": null,
+  "manifest": "evidence/baseline-manifest.json",
+  "reference_screenshot": "evidence/reference.png",
+  "environment": "evidence/reference-env.json",
+  "approved_by": null,
+  "approved_at": null,
+  "scope": "待填写",
+  "assets_editability": "待填写"
+}

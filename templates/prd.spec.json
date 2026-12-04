@@ -1,0 +1,47 @@
+{
+  "version": "0.1-draft",
+  "status": "DRAFT",
+  "product": "待填写",
+  "goal": "待填写",
+  "users": [],
+  "scenarios": [],
+  "scope": {
+    "in": [],
+    "out": []
+  },
+  "facts": [],
+  "assumptions": [],
+  "open_questions": [],
+  "roles_permissions": [],
+  "business_objects": [],
+  "metrics": [
+    {
+      "id": "M-01",
+      "name": "待确认",
+      "source": null,
+      "unit": null,
+      "aggregation": null,
+      "time_window": null,
+      "denominator": null,
+      "mock": true
+    }
+  ],
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "description": "待填写",
+      "acceptance_ids": [
+        "AC-01"
+      ]
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "AC-01",
+      "given": "待填写",
+      "when": "待填写",
+      "then": "待填写",
+      "evidence": "待填写"
+    }
+  ]
+}

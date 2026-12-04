@@ -1,0 +1,34 @@
+# Local environments and generated artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+build/
+work/
+outputs/
+evidence/
+reports/
+private/
+experiments/
+*.log
+*.zip
+*.bak
+*.tmp
+
+# Credentials, account files and editor/system state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+account*.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

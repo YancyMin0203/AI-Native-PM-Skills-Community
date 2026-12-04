@@ -1,0 +1,18 @@
+{
+  "browser": null,
+  "browser_version": null,
+  "os": null,
+  "fonts": null,
+  "viewport": [
+    1280,
+    720
+  ],
+  "dpr": 1,
+  "zoom": 1,
+  "theme": null,
+  "locale": null,
+  "data_snapshot": null,
+  "animation_state": null,
+  "color_space": "sRGB",
+  "capture_method": null
+}
